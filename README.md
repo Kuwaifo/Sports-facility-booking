@@ -15,7 +15,7 @@ A Java console application that lets university students and staff view and book
 ## How to run
 1. Clone the repository
 2. Open the project in NetBeans (or any Java IDE)
-3. Run the main class
+3. Run the main class - Task3
 
 ## Built with
 Java, NetBeans
